@@ -1,5 +1,12 @@
-//! SigmaOS-top — backend-dispatch library.
+//! SigmaOS-top — /proc process-table model plus backend dispatch.
+//!
+//! `procfs` implements top(1)-style snapshots: /proc/[pid]/stat,
+//! /status, /proc/stat aggregate jiffies, /proc/meminfo, CPU%/MEM%
+//! deltas between passes, sorting, and batch-mode rendering.
 #![forbid(unsafe_code)]
+
+pub mod procfs;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
