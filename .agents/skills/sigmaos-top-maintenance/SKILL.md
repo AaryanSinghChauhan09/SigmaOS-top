@@ -1,6 +1,6 @@
 ---
 name: sigmaos-top-maintenance
-description: Maintain SigmaOS-top (system): top process viewer: live process table snapshots
+description: "Maintain SigmaOS-top (system): top process viewer: live process table snapshots"
 ---
 
 # SigmaOS-top Maintenance & Parity Skill
