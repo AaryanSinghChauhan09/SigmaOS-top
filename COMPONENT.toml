@@ -7,7 +7,7 @@ description = "top process viewer: live process table snapshots"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-top"]
 depends_on = []
 
 [maturity]
