@@ -4,7 +4,7 @@ top process viewer: live process table snapshots
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-top`
 - **Maturity:** Implemented
 - **Language:** rust
 
