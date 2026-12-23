@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "top process viewer: live process table snapshots"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
